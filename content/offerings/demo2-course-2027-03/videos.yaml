@@ -1,0 +1,8 @@
+# ISOLATION CHECK: this video belongs to Bunny library 824856, which is owned by customer
+# "vchernoy", not "claude-demo". The platform must NOT sign it here, so the player must not play.
+videos:
+  borrowed-recording:
+    provider: bunny
+    libraryId: "824856"
+    videoId: "c5bf84e8-81ee-4183-9db4-bc65e2fbdf26"
+    title: "Another customer's recording (must not play)"
