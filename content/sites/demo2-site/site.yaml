@@ -1,6 +1,6 @@
 # FAKE public site of the test customer "claude-demo".
 title: "TEST (customer 2) · Claude Demo Academy"
-visibility: public
+visibility: unlisted   # test content: listed only for editors
 navigation:
   - title: Home
     page: index
